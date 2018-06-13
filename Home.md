@@ -3,14 +3,14 @@ Welcome to the MismatchLossStudy wiki!
 Factors contributing to System Level Mismatch Loss
 
 **Implemented**
-* •Manufacturing variability 
+* Manufacturing variability 
 
 **Future scope**
-* •Shading
-* •Non-uniformsoiling
-* •Operating temperature non-uniformity 
-* •Varying DC wiring lengths
-* •Uneven degradation
+* Shading
+* Non-uniformsoiling
+* Operating temperature non-uniformity 
+* Varying DC wiring lengths
+* Uneven degradation
 
 **PVMismatch**
 * Core framework for the study
