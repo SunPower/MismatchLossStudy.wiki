@@ -12,7 +12,7 @@ Factors contributing to System Level Mismatch Loss
 * Varying DC wiring lengths
 * Uneven degradation
 
-**PVMismatch**
+**What is PVMismatch?**
 * Core framework for the study
 * An explicit IV curve calculator 
 * Written in Python 
